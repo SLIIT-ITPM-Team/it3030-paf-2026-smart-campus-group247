@@ -1,0 +1,15 @@
+# Backend
+backend/**/target/
+
+# Frontend
+frontend/**/node_modules/
+frontend/**/dist/
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+config.bat
+node_modules
